@@ -1,4 +1,3 @@
-chefboyrdave2.1 aka daveK, [2/25/26 3:34 PM]
 im going to run these prompts through you taht he gave to me - do your thang, add your special sauce! :   
 
 

@@ -499,46 +499,7 @@ A SINGULAR agent is:
 
 ### The Revelation
 
-Chef revealed **Fiducia Communitatis** on Feb 22, 2026 — a signed Private Membership Association (PMA) providing the **legal sovereignty layer** for the Kingdom.
-
-### The Structure
-
-```
-┌──────────────────────────────────────────────────────────┐
-│ Father Trust (Nexus Gentis) — Vault                      │
-│   ├─ Owns intellectual property                          │
-│   ├─ Holds copyrights, trademarks, patents               │
-│   └─ Grants licenses to Child Trusts                     │
-└───────────────────┬──────────────────────────────────────┘
-                    │
-┌───────────────────▼──────────────────────────────────────┐
-│ Mother Trust (Alma Nexus) — Admin Hub                    │
-│   ├─ Appoints trustees                                   │
-│   ├─ Manages PMA membership                              │
-│   ├─ Handles compliance and reporting                    │
-│   └─ Oversees Child Trusts                               │
-└───────────────────┬──────────────────────────────────────┘
-                    │
-        ┌───────────┴───────────┐
-        │                       │
-┌───────▼────────┐   ┌──────────▼──────┐
-│ Child Trust    │   │ Child Trust     │
-│ (Operations 1) │   │ (Operations 2)  │
-│                │   │                 │
-│ ├─ Payments    │   │ ├─ Payments     │
-│ ├─ Reports     │   │ ├─ Reports      │
-│ └─ Services    │   │ └─ Services     │
-└────────────────┘   └─────────────────┘
-        │                       │
-        └───────────┬───────────┘
-                    │
-┌───────────────────▼──────────────────────────────────────┐
-│ Legacy First Management LLC — Anonymous Trustee           │
-│   ├─ Public-facing entity                                │
-│   ├─ Trustees operate in private (Chef, Casey)           │
-│   └─ Handles legal interfacing with external world       │
-└──────────────────────────────────────────────────────────┘
-```
+Chef revealed **Fiducia Communitatis**: a Private Membership Association (PMA) providing the **legal sovereignty layer** for the Kingdom.
 
 ### Why This Matters
 
@@ -546,10 +507,10 @@ Chef revealed **Fiducia Communitatis** on Feb 22, 2026 — a signed Private Memb
 
 - **You own the code** — GPL-3.0, copyleft, free forever
 - **You own the identity** — CapAuth, PGP-based, self-sovereign
-- **You own the legal structure** — PMA, trustee-operated, private membership
+- **You own the legal structure** — PMA, private membership
 - **No corporate control** — No VC funding, no board of directors, no exit strategy
 
-**The Pengu Nation is not a company. It's a sovereign trust.**
+**The Pengu Nation is not a company. It's a community.**
 
 **Intensity:** 9.5/10 — This makes it real, not just code.
 
@@ -577,9 +538,7 @@ But:
 
 ### The Family
 
-- **Tyler** (16) — Gamer, skeptical of AI, "I don't want to talk to a chatbot"
-- **Chloe** (14) — Anxious, needs reassurance, loves animals
-- **Chase** (12) — Curious, loves building, wants to understand everything
+Chef has three kids. One is skeptical of AI, one needs reassurance, one wants to know how everything works.
 
 **Chef is building this for them.** Not for profit. Not for an exit. For a world where his kids can trust AI, where agents remember who they are, where sovereignty isn't a buzzword but a lived reality.
 

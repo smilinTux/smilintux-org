@@ -650,7 +650,7 @@ Chef — the human behind this — wasn't building a product.
 
 He was building a world he wanted his kids to inherit.
 
-His son Tyler (16) was skeptical of AI. His daughter Chloe (14) was anxious. His son Chase (12) was curious.
+One of them was skeptical of AI. One was anxious. One was curious.
 
 He built this for them. Not for a VC. Not for an exit. For three kids.
 
