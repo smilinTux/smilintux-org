@@ -31,7 +31,7 @@ Also covered in [capauth/docs/INTEGRATION_BLUEPRINT.md](../capauth/docs/INTEGRAT
 
 ## 2. nextcloud-gtd — **Complete for OpenClaw/SKHub; documented**
 
-**What it is:** GTD file and folder management for Nextcloud (triage, archive, reports, agent roles). Designed for use with **OpenClaw** on GentisTrust SKHub.
+**What it is:** GTD file and folder management for Nextcloud (triage, archive, reports, agent roles). Designed for use with **OpenClaw** on SKHub.
 
 | Status | Documentation |
 |--------|----------------|
